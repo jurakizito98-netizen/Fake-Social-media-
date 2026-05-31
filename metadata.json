@@ -1,0 +1,6 @@
+{
+  "name": "Social Studio",
+  "description": "An interactive real-time social media profile mockup engine with built-in templates and AI-powered bio or post generation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Design system print stylesheet rules for vector-perfect PDF exports */
+@media print {
+  header,
+  footer,
+  #control_panel,
+  .no-print,
+  button,
+  p.text-center,
+  div.text-center {
+    display: none !important;
+  }
+  
+  body, 
+  html {
+    background-color: #07090e !important;
+    color: #f1f3f9 !important;
+  }
+  
+  #simulated_phone_wrapper {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) scale(1.25) !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    page-break-inside: avoid;
+  }
+}
